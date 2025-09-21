@@ -1,0 +1,126 @@
+.outerCalc {
+  display: flex;
+  width: 50%;
+  gap: 50px;
+  justify-self: center;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap; /* ✅ stacks on small screens */
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 5px;
+  margin-top: 120px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.h1 {
+  color: orangered;
+  margin: 0;
+  font-size: 3rem;
+}
+
+.name {
+  background: black;
+  color: gray;
+  padding: 5px 10px;
+  font-size: 1.2rem;
+}
+
+.left p {
+  font-size: 150px;
+  line-height: 1;
+  margin: 0;
+}
+
+.history {
+  background: #111;
+  color: lime;
+  padding: 10px;
+  border-radius: 8px;
+  width: 180px;
+  font-size: 0.9rem;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+/* Calculator box */
+.calc {
+  background: #000;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8),
+              inset 0 -4px 8px rgba(255, 255, 255, 0.1);
+}
+
+.input {
+  width: 100%;
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  text-align: right;
+  padding: 10px;
+  background: #111;
+  color: cyan;
+  margin-bottom: 15px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  height: 60px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1.2em;
+  font-weight: bold;
+  background: linear-gradient(145deg, #1c1c1c, #000);
+  color: white;
+  box-shadow: 2px 2px 6px #0a0a0a, -2px -2px 6px #2a2a2a;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #f7b47b;
+  color: black;
+}
+
+button.equal {
+  background: orangered;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .outerCalc {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .h1 {
+    font-size: 2rem;
+  }
+  .left p {
+    font-size: 100px;
+  }
+  button {
+    height: 50px;
+    font-size: 1rem;
+  }
+}
